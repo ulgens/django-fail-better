@@ -41,18 +41,18 @@ Issues = "https://github.com/ulgens/django-fail-better/issues"
 
 [dependency-groups]
 dev = [
-    "copier==9.18.2",
-    "copier-template-extensions==0.3.3",
+    "copier==9.19.1",
+    "copier-template-extensions==0.3.4",
     "ipdb==0.13.13",
-    "ipython==9.17.1",
+    "ipython==9.19.1",
     # Having ruff in the venv helps with IDE's auto lint/format integrations
     "ruff==0.16.8",
     "ty==0.0.81",
     { include-group = "pytest" },
 ]
 pytest = [
-    "pytest==9.1.1",
-    "pytest-randomly==5.0.0",
+    "pytest==9.2.0",
+    "pytest-randomly==5.1.0",
     "pytest-xdist==3.8.0",
 ]
 
